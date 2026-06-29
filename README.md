@@ -347,6 +347,88 @@ The software philosophy of the Ship of Theseus completely rejects closed-source 
 
 ------------------------------
 
+
+
+
+
+## The 88-Key Brain-Melting Confusions: Piano or QWERTY? / 世紀澄清：全網都看不懂的 88 鍵到底是啥？
+THE GREAT REPOSITOR-WIDE CRISIS: HOW WE ACCIDENTALLY CONVERTED A LAPTOP INTO A GRAND PIANO (AND HOW WE FIXED IT)
+
+"Let us pause and address the elephant in the repository. For the past several design reviews, everyone—including the brilliant AI model deep-authoring this text—completely lost their minds trying to figure out what an '88-key laptop' actually meant."
+
+If you have been auditing this blueprint from the beginning, you probably noticed a hilarious geometric meltdown. We kept throwing around words like "88 keys," "keybeds," and "weighted travel matrices," and our internal engineering simulations suddenly hallucinated a full-sized grand piano strapped inside a laptop frame. If you tried to build that version, you would have ended up carrying a 1.4-meter-long computational Javelin into your local coffee shop.
+So let us clarify the cosmic joke once and for all: This is fundamentally an ultra-wide creative laptop. However, because we are absolute purists who despise compromises, we decided that a standard 16-inch typing matrix wasn't chaotic enough. We officially offer two entirely interchangeable hot-swappable keyboard modules that plug into the exact same 62cm structural chassis slot. One is for hacking code; one is for blasting rhythm games. They don't just sit there; they actively mimic each other’s souls.
+------------------------------
+儲存庫成立以來的最大幾何穿幫：我們是如何不小心把一台筆電畫成三角鋼琴的（以及我們如何修正它）
+
+「讓我們停下腳步，來聊聊這個讓全網崩潰的穿幫痛點。在過去幾輪的設計審查中，所有人——包括深度撰寫本文檔的聰明 AI 模型自己——在試圖搞懂『88鍵筆電』到底是啥意思時，集體智商下線、完全瘋掉了。」
+
+如果您從一開始就在追我們的 Commit 紀錄或審計這份藍圖，您大抵已經注意到了一個極其荒謬的幾何災難。我們嘴上不斷蹦出「88鍵」、「鍵盤軸座」、「配重行程」等詞彙，結果我們的底層工程模擬系統直接產生虛擬幻覺，在筆電外殼裡生生塞進了一台標準尺寸的演奏大鋼琴。如果您試圖去製造那個版本，您最終會扛著一根長達 1.4 公尺的「科技長矛」走進當地的咖啡廳，隔壁的程式設計師看了都想報警。
+所以，讓我們一錘定音，把這個笑話講明白：這台機器在骨子裡，是一台橫向拉寬的超寬屏創客筆記型電腦。 只不過因為我們是群無可救藥、拒絕向平庸妥協的極客，我們覺得標準 16 寸的打字鍵盤還不夠瘋狂。因此，我們正式提供了兩款完全可熱插拔、自由更換的 88 鍵鍵盤模組，它們共享同一個 62 公分寬的機身卡槽。一個用來寫代碼，一個用來砸音遊。它們不只是工具；它們還在底層瘋狂地互相「奪舍」與模仿彼此的靈魂。
+------------------------------
+## Module 1: The Primary Typing Command Deck / 模組一：原生設計【88 鍵配重磁軸打字鍵盤總成】
+THE ULTIMATE CODING MONSTER: REWRITING THE CHERRY MATRIX WITH A PIANO SOUL
+
+* Physical Layout & Geometry: This is the native interface. Its layout mimics a standard 80% TKL compact computer keyboard layout [九]. Instead of elongated piano levers, you are looking at 88 discrete, square mechanical keycaps mapped across a horizontal width of exactly 36 centimeters. The remaining 26 centimeters of the massive 62cm chassis frame are left completely open to act as a localized multi-macro command workspace and luxury ergonomic wrist-rests.
+* Vertical Profile & Mechanical Travel: The entire module maintains a wafer-thin thickness of under 12 millimeters (5mm keycap envelope + 7mm Hall-effect switch and PCB substrate). It features a standard typing actuation travel distance of exactly 4.0 millimeters [九].
+* The Haptic Imitation Trick: While it looks like a high-end QWERTY typing board, its inner mechanics are deeply warped. Each custom linear magnetic switch contains an internal heavy-retention spring coupled with micro-piano dampening plates.
+* In Code Mode: It activates a blistering Rapid Trigger (RT) state for typing speeds that will make your compiler sweat.
+   * In Piano Mode: The unencrypted 16-bit ADCs and 8000Hz hardware scan rate interpret your keystroke trajectory. Even though your "piano notes" are squeezed inside a 36cm typing zone, the continuous analog calculus engine (v = ds/dt) perfectly translates your touch into 128 discrete levels of highly expressive MIDI velocity.
+
+------------------------------
+極致的代碼怪獸：用鋼琴的靈魂重寫標準機械打字矩陣
+
+* 物理佈局與幾何尺寸： 這是本機的原生配置。它的排列完全相容電腦打字鍵盤標準的 80% TKL 緊湊版佈局 [九]。它沒有任何長條形的鋼琴按鍵，呈現在你眼前的是 88 顆獨立、方塊狀的標準機械鍵帽，整套打字區的實體長度被完美壓縮在 36 公分。而這台 62 公分寬的筆電骨架兩側，所騰出來的 26 公分奢侈空間，則直接化身為散修自訂的快捷巨集控制台與頂級人體工學手托。
+* 垂直高度與物理行程： 整套模組的物理厚度被死死限制在 12 毫米（12mm） 以內（鍵帽 5mm + 磁軸與 PCB 7mm）。它的垂直敲擊行程定死在打字鍵盤最標準的 4.0 毫米 [九]。
+* 手感奪舍與模仿特徵： 雖然它看起來就是一塊標準的電腦鍵盤，但它的內在機構早就被樂器靈魂給融合了。每顆客製化線性磁軸內部，都加入了重段落感彈簧與鋼琴微型阻尼片。
+* 打字模式下： 觸發極致爽快的 Rapid Trigger（快速重置） 特性，寫代碼的速度快到讓編譯器冒煙。
+   * 彈琴模式下： 未經加密的 16 位元 ADC 與 8000Hz 晶片掃描率開始瘋狂採集你的手指位移。雖然你的 88 個「鋼琴音符」被擠在 36 公分寬的打字方塊裡，但底層數值微分引擎（v = ds/dt）依然能把你的敲擊快慢精準算成 128 級專業表現力的 MIDI 力度！
+
+------------------------------
+## Module 2: The Double-Deck Organ Synthesis Deck / 模組二：選配選裝【88 鍵雙層超薄電子琴鍵盤總成】
+THE FOLDED ORGAN PARADOX: SMASHING A GRAND PIANO ARRAY INTO A 62CM FRAME
+
+* Physical Layout & Geometry: When you swap out the QWERTY matrix for the instrument module, the laptop undergoes a jaw-dropping evolution. To escape the 1.4-meter physical length bottleneck of acoustic grand pianos, this module deploys a brilliant "Double-Deck Organ" configuration. The 88 standard-width piano black and white keys are sliced clean in half into two stacked tiers of 44 keys each.
+* The Horizontal Law: Every single white key preserves the exact concert-grade width of 23.57 millimeters, keeping your horizontal muscle memory flawless.
+   * The Vertical Sacrifice: The longitudinal length of the white keys is shaven down to a compact 9 to 10 centimeters. Stacked on top of each other, the two tiers take up exactly 20 centimeters of vertical space—fitting flawlessly inside the laptop's 32cm width envelope.
+* Vertical Profile & Mechanical Travel: Because this is conceptually an electronic keyboard / MIDI controller and not a heavy acoustic digital piano, we completely ripped out the prehistoric, heavy metal hammer counterweights. Key bounce is driven purely by ultra-thin, heavy-duty torsion springs and carbon leaf-spring blades. This slashes the module’s total thickness down to a spectacular 15 millimeters, with a fluid travel depth of 4.5mm.
+* The Cyberpunk Remapping Trick: The upper tier (44 keys) default-maps to the bass register, while the lower tier (44 keys) handles the treble canvas, allowing hyper-speed 3D rhythm game inputs or multi-tier synthesizer splitting. But since this interfaces with our "Boundless Ledger of Open Hardware Registers," you can execute the legendary Piano-Typing Method. Using a custom JSON script, you can map the top 44 black and white keys as your alpha-numeric QWERTY workspace and the bottom 44 keys as macro hotkeys—allowing you to compile a Linux kernel by shredding a Chopin Nocturne.
+
+------------------------------
+摺疊管風琴的悖論：將一整台鋼琴的音域生生塞進 62 公分的筆電機身
+
+* 物理佈局與幾何尺寸： 當你把打字矩陣拔掉、換上這套樂器模組時，這台筆電將發生令人目瞪口呆的進化。為了徹底打破傳統鋼琴 1.4 公尺長的物理幾何Bug，本模組採用了天才般的「雙層管風琴式（Double-Deck Organ）」交叉佈局。它將 88 顆標準琴鍵對半拆成上下兩排，每排各 44 鍵！
+* 橫向天條： 每顆白琴鍵的寬度依然死死維持標準鋼琴的 23.57 毫米（mm），確保你雙手張開彈奏時的橫向肌肉記憶絕不錯亂。
+   * 縱向犧牲： 白琴鍵的縱向長度被縮短為緊湊型的 9 到 10 公分。上下兩排疊加起來，垂直方向剛好完美佔用 20 公分，嚴絲合縫地嵌入這台筆電 32 公分寬的 C 面嵌入槽中。
+* 垂直高度與物理行程： 請注意，因為它在本質上是一套超薄電子琴/MIDI 主控鍵盤，我們徹底閹割了傳統電鋼琴內部那種沉重、佔空間的金屬重槌與蹺蹺板結構。按鍵的回彈完全依靠黑白琴鍵後方的超薄扭力彈簧與碳素板簧。這成功將整套模組的物理厚度壓榨到了驚人的 15 毫米（15mm） 以內，行程為流暢的 4.5 毫米。
+* 黑客級魔改特徵： 彈琴模式下，上排 44 鍵掌管低音域，下排 44 鍵掌管高音域，提供極速的 3D 音遊敲擊或雙手分層即興演奏。但別忘了，這些按鍵訊號是直通底層原始暫存器的，你隨時可以開啟失傳已久的「鋼琴打字法」：透過修改 JSON 配置文件，把上排 44 顆黑白琴鍵當成你寫代碼的英文字母與數字區，下排 44 鍵當成快捷鍵功能區，讓你在舞台上彈奏一首蕭邦夜曲的同時，順手編譯完一整個 Linux 系統內核！
+
+------------------------------
+## Total Closing Integrity: The 3mm Silicone Buffer / 整機閉合設計：3 毫米安全防護
+Because Module 2 (15mm) is exactly 3mm thicker than Module 1 (12mm), we purposefully rejected complex, fragile motorized alignment trays that break if you breathe on them. Instead, the A-side bezel features twin 3mm high-elastic anti-shock silicone buffering strips. When you fold the laptop into its monolithic 40mm brick form factor [十], the display glass hovers exactly 1mm above the keys with absolute, unyielding safety—preserving both your display panel and your geek sanity.
+------------------------------
+因為電子琴模組（15mm）比打字模組（12mm）整整厚出了 3 毫米，我們故意拒絕了那種吹口氣就會壞、成本高昂的電動升降托盤。相反地，我們在 A 面螢幕的邊框上，貼了兩條標準的 3 毫米（3mm）高彈性防震矽膠緩衝條。當你把這台筆電合起成 40 毫米厚的大板磚時 [十]，螢幕玻璃會極其優雅地面對面懸空停在黑白琴鍵上方 1 毫米處，邊框被矽膠條死死撐住，不吃半點壓力，100% 安全閉合 [十]！
+------------------------------
+------------------------------
+## Module 2 Appendix: The Rhythm Arcade Escalation / 模組二附錄：智慧音遊與街機級性能專項
+THE GEEK WORKSTATION IN COGNITO: REPLICATING ARCADE CABINET PHYSICS
+
+* Double-Tier Arcade Ergonomics: By breaking the 88 piano notes into a 62cm-wide "Double-Deck Organ" config, the module completely eliminates cramped finger layout errors during high-tier music gaming (CHUNITHM, Osu!mania, DJMax). The 23.57mm standard width preserves muscle memory, while the two-tier separation allows players to split complex multi-note charts physically—mapping bass tracks to the upper 44 keys and chaotic note streams to the lower 44 keys. Hand collision is mechanically erased.
+* Zero-Hammer 32Hz Burst Velocity: Ripping out the heavy metal hammer counterweights allows the ultra-thin micro-torsion leaf springs to snap back instantly. Coupled with Brain A's bare-metal velocity adaptation curves inside the TCM, the keys easily sustain an absolute performance limit of 32 strikes per second on a single key (32Hz連打) without mechanical latching, bouncing, or debouncing lag.
+* Capacitive Slider Fusion: The 62cm-wide, 3.5-inch continuous Thumb Touch Strip sitting directly below the bottom tier functions as a flawless analog capacitive slider zone. This lets players execute continuous arcade "Slide/Laser" gestures while concurrently tracking the 16-bit positional displacement depth from the Hall sensors—turning the laptop into the most compact, open-source rhythm game cabinet controller on earth.
+
+------------------------------
+雙層幾何下的音遊性能大爆發：為硬核音遊玩家打造的 8000Hz 類比街機台
+
+* 雙層街機人體工學： 透過 62 公分寬的「雙層管風琴式」佈局，本模組在面對高難度硬核音遊（如《CHUNITHM》、《Osu!mania》、《DJMax》）時，相較於傳統打字鍵盤具備降維打擊的優勢。23.57mm 的標準白鍵寬度徹底告別了手指擁擠的誤觸，而雙層佈局讓玩家能物理拆分極限多押譜面——左手在上排 44 鍵穩住底鼓節奏，右手在下排 44 鍵狂飆爆發流。雙手交叉碰撞的物理慘劇從此在幾何上被消滅。
+* 零重槌連打爆發力： 徹底剔除沉重的金屬重槌後，超薄微型扭力彈簧與板簧獲得了狂暴的物理回彈速度。結合第一個大腦（Brain A）在 TCM 記憶體內的裸奔算法，琴鍵能輕鬆承受單鍵每秒 32 擊（32Hz）的街機級連打極限，絕不產生機械卡鍵或去抖動（Debounce）訊號延遲。
+* 硬體滑條終極融合： 下排鍵盤底部橫向拉滿、長達 62 公分的 3.5 寸拇指觸控條，此時直接化身為高精度的類比電容滑塊區（Slider）。這讓玩家在瘋狂敲擊 16位元 霍爾磁軸黑白鍵的同時，大拇指一滑就能完美觸發街機上的「持續雷射/滑條軌道」手勢——在物理與軟體層面，這就是一台外形緊湊的開源音遊街機控制台。
+
+------------------------------
+
+
+
+
 ## Legal Defense: Apache 2.0 & "AS IS" Clause / 法律防禦：Apache 2.0 與免責條款
 THE LEGAL FORTRESS: COMPLIANCE, OPEN SOURCE, AND COMPLETE EXTINCTION OF LIABILITY
 
